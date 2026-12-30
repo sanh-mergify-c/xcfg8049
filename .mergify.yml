@@ -2,7 +2,3 @@ queue_rules:
   - name: default
     queue_conditions: []
     merge_conditions: []
-    merge_method: merge
-    commit_message_format:
-      title: pr-title
-      body: pr-body
