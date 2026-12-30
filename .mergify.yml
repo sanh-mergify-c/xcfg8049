@@ -2,4 +2,3 @@ queue_rules:
   - name: default
     queue_conditions: []
     merge_conditions: []
-    merge_bot_account: sanhacks1
