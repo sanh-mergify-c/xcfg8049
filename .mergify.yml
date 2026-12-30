@@ -1,0 +1,6 @@
+queue_rules:
+  - name: member-rule
+commands_restrictions:
+  queue:
+    conditions:
+      - base = main
