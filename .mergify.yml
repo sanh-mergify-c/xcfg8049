@@ -2,3 +2,7 @@ queue_rules:
   - name: default
     queue_conditions: []
     merge_conditions: []
+defaults:
+  actions:
+    copy:
+      bot_account: sanhacks1
